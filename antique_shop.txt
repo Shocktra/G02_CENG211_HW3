@@ -1,0 +1,27 @@
+// Shop Display Puzzle - Puzzle to solve: "Antique Shop"
+// Lines starting with // are comments and must be ignored.
+// SIZE  : number of rows x number of columns of the display case grid (max 9x10)
+// LAYOUT: one line per grid row. '.' = empty, '#' = shelf, 'X' = blocked square
+// START : name, color, type, size (rows x columns), location of its top-left square
+// ITEM  : name, color, type, size (rows x columns)
+SIZE 9x10
+LAYOUT
+..........
+..........
+##########
+..........
+..........
+##########
+..........
+..........
+.......XXX
+START Stylish Jug, WHITE, CHINA, 2x3, R4-C3
+ITEM Sugar Bowl, RED, CHINA, 2x3
+ITEM Ticking Clock, YELLOW, CLOCK, 2x3
+ITEM Dusty Tome, RED, BOOK, 2x2
+ITEM Art Piece, PURPLE, PAINTING, 3x3
+ITEM Creaky Clock, RED, CLOCK, 2x3
+ITEM Elegant Coffee Pot, YELLOW, CHINA, 2x3
+ITEM Graceful Clock, PURPLE, CLOCK, 2x3
+ITEM Portrait, RED, PAINTING, 3x3
+ITEM Heavy Manuscript, PURPLE, BOOK, 2x2

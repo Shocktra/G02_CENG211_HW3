@@ -1,0 +1,447 @@
+Welcome to Shop Display Puzzle App.
+Please enter the name of the puzzle file: antique_shop.txt
+The puzzle file has been loaded. The display case (9x10) is being prepared.
+Your goal is to place all items so that the customer buys every single one of them.
+
+The initial state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  |   |   |   |   |   |   |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> NOT PLACED
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> NOT PLACED
+  D - Dusty Tome          RED     BOOK      2x2  ---> NOT PLACED
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> NOT PLACED
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> NOT PLACED
+  I - Portrait            RED     PAINTING  3x3  ---> NOT PLACED
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> NOT PLACED
+
+=====> MAIN MENU (Items left to place: 9)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: B
+Please enter the location of the top-left square for Sugar Bowl (B) (2x3): R7-C7
+Sugar Bowl (B) has been placed on R7-C7. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  |   |   |   |   |   |   | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  |   |   |   |   |   |   | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  |   |   |   |   |   |   |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> NOT PLACED
+  D - Dusty Tome          RED     BOOK      2x2  ---> NOT PLACED
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> NOT PLACED
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> NOT PLACED
+  I - Portrait            RED     PAINTING  3x3  ---> NOT PLACED
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> NOT PLACED
+
+=====> MAIN MENU (Items left to place: 8)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: E
+Please enter the location of the top-left square for Art Piece (E) (3x3): R7-C1
+Art Piece (E) has been placed on R7-C1. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E |   |   |   | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E |   |   |   | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E |   |   |   |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> NOT PLACED
+  D - Dusty Tome          RED     BOOK      2x2  ---> NOT PLACED
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> NOT PLACED
+  I - Portrait            RED     PAINTING  3x3  ---> NOT PLACED
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> NOT PLACED
+
+=====> MAIN MENU (Items left to place: 7)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: I
+Please enter the location of the top-left square for Portrait (I) (3x3): R7-C4
+Portrait (I) has been placed on R7-C4. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  |   |   | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E | I | I | I |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> NOT PLACED
+  D - Dusty Tome          RED     BOOK      2x2  ---> NOT PLACED
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> NOT PLACED
+  I - Portrait            RED     PAINTING  3x3  ---> R7-C4
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> NOT PLACED
+
+=====> MAIN MENU (Items left to place: 6)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: J
+Please enter the location of the top-left square for Heavy Manuscript (J) (2x2): R4-C1
+Heavy Manuscript (J) has been placed on R4-C1. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  | J | J | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  | J | J | A | A | A |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E | I | I | I |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> NOT PLACED
+  D - Dusty Tome          RED     BOOK      2x2  ---> NOT PLACED
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> NOT PLACED
+  I - Portrait            RED     PAINTING  3x3  ---> R7-C4
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> R4-C1
+
+=====> MAIN MENU (Items left to place: 5)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: C
+Please enter the location of the top-left square for Ticking Clock (C) (2x3): R4-C6
+Ticking Clock (C) has been placed on R4-C6. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  | J | J | A | A | A | C | C | C |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  | J | J | A | A | A | C | C | C |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E | I | I | I |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> R4-C6
+  D - Dusty Tome          RED     BOOK      2x2  ---> NOT PLACED
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> NOT PLACED
+  I - Portrait            RED     PAINTING  3x3  ---> R7-C4
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> R4-C1
+
+=====> MAIN MENU (Items left to place: 4)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: D
+Please enter the location of the top-left square for Dusty Tome (D) (2x2): R4-C9
+Dusty Tome (D) has been placed on R4-C9. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  |   |   |   |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E | I | I | I |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> R4-C6
+  D - Dusty Tome          RED     BOOK      2x2  ---> R4-C9
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> NOT PLACED
+  I - Portrait            RED     PAINTING  3x3  ---> R7-C4
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> R4-C1
+
+=====> MAIN MENU (Items left to place: 3)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: H
+Please enter the location of the top-left square for Graceful Clock (H) (2x3): R1-C1
+Graceful Clock (H) has been placed on R1-C1. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  | H | H | H |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  | H | H | H |   |   |   |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E | I | I | I |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> R4-C6
+  D - Dusty Tome          RED     BOOK      2x2  ---> R4-C9
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> NOT PLACED
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> R1-C1
+  I - Portrait            RED     PAINTING  3x3  ---> R7-C4
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> R4-C1
+
+=====> MAIN MENU (Items left to place: 2)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: G
+Please enter the location of the top-left square for Elegant Coffee Pot (G) (2x3): R1-C4
+Elegant Coffee Pot (G) has been placed on R1-C4. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  | H | H | H | G | G | G |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  | H | H | H | G | G | G |   |   |   |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E | I | I | I |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> R4-C6
+  D - Dusty Tome          RED     BOOK      2x2  ---> R4-C9
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> NOT PLACED
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> R1-C4
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> R1-C1
+  I - Portrait            RED     PAINTING  3x3  ---> R7-C4
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> R4-C1
+
+=====> MAIN MENU (Items left to place: 1)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 2
+Please enter the ID of the item you want to place: F
+Please enter the location of the top-left square for Creaky Clock (F) (2x3): R1-C7
+Creaky Clock (F) has been placed on R1-C7. The new state of the display case:
+     C1  C2  C3  C4  C5  C6  C7  C8  C9  C10
+    +---+---+---+---+---+---+---+---+---+---+
+R1  | H | H | H | G | G | G | F | F | F |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R2  | H | H | H | G | G | G | F | F | F |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R3  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R4  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R5  | J | J | A | A | A | C | C | C | D | D |
+    +---+---+---+---+---+---+---+---+---+---+
+R6  |###|###|###|###|###|###|###|###|###|###|
+    +---+---+---+---+---+---+---+---+---+---+
+R7  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R8  | E | E | E | I | I | I | B | B | B |   |
+    +---+---+---+---+---+---+---+---+---+---+
+R9  | E | E | E | I | I | I |   |XXX|XXX|XXX|
+    +---+---+---+---+---+---+---+---+---+---+
+Items:
+  A - Stylish Jug         WHITE   CHINA     2x3  ---> R4-C3 (STARTING ITEM)
+  B - Sugar Bowl          RED     CHINA     2x3  ---> R7-C7
+  C - Ticking Clock       YELLOW  CLOCK     2x3  ---> R4-C6
+  D - Dusty Tome          RED     BOOK      2x2  ---> R4-C9
+  E - Art Piece           PURPLE  PAINTING  3x3  ---> R7-C1
+  F - Creaky Clock        RED     CLOCK     2x3  ---> R1-C7
+  G - Elegant Coffee Pot  YELLOW  CHINA     2x3  ---> R1-C4
+  H - Graceful Clock      PURPLE  CLOCK     2x3  ---> R1-C1
+  I - Portrait            RED     PAINTING  3x3  ---> R7-C4
+  J - Heavy Manuscript    PURPLE  BOOK      2x2  ---> R4-C1
+
+=====> MAIN MENU (Items left to place: 0)
+[1] Show the display case
+[2] Place an item
+[3] Remove an item
+[4] Open the shop!
+[5] Reset the display case
+[6] Quit
+Please enter your choice: 4
+---> THE SHOP IS OPEN! A customer walks in...
+The customer sees the starting item Stylish Jug (A) [WHITE CHINA] and buys it.
+The customer buys Elegant Coffee Pot (G) [YELLOW CHINA] ---> same type as Stylish Jug (A).
+The customer buys Ticking Clock (C) [YELLOW CLOCK] ---> same color as Elegant Coffee Pot (G).
+The customer buys Creaky Clock (F) [RED CLOCK] ---> same type as Ticking Clock (C).
+The customer buys Dusty Tome (D) [RED BOOK] ---> same color as Creaky Clock (F).
+The customer buys Sugar Bowl (B) [RED CHINA] ---> same color as Dusty Tome (D).
+The customer buys Portrait (I) [RED PAINTING] ---> same color as Sugar Bowl (B).
+The customer buys Art Piece (E) [PURPLE PAINTING] ---> same type as Portrait (I).
+The customer buys Heavy Manuscript (J) [PURPLE BOOK] ---> same color as Art Piece (E).
+The customer buys Graceful Clock (H) [PURPLE CLOCK] ---> same color as Heavy Manuscript (J).
+Sold items: 10/10
+******** ALL ITEMS ARE SOLD! ********
+The puzzle has been SUCCESSFULLY solved!
