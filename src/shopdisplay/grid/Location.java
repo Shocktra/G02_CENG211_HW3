@@ -24,7 +24,7 @@ public class Location {
 	public static Location parse(String text) throws InvalidInputException {
 		Matcher matcher = FORMAT.matcher(text);
 		if (!matcher.matches()) {
-			throw new InvalidInputException("The location is not valid.");
+			throw new InvalidInputException("The location must be written like R3-C1 or 3-1.");
 		}
 		// groups 1-2 belong to the R3-C1 format, groups 3-4 belong to the 3-1 format
 		int firstGroup = matcher.group(1) != null ? 1 : 3;
